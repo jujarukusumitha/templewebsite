@@ -21,14 +21,13 @@ export default function DonationForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
 
-  // validation errors
   const [errors, setErrors] = useState({});
 
   function choosePreset(val) {
     setSelectedPreset(val);
     setAmount(val);
     setCustomAmount(val);
-    // clear error for amount if any
+
     setErrors((prev) => ({ ...prev, amount: undefined }));
   }
 
@@ -37,21 +36,21 @@ export default function DonationForm() {
     setCustomAmount(v);
     setAmount(v);
     setSelectedPreset(null);
-    // clear error for amount if user changes it
+
     setErrors((prev) => ({ ...prev, amount: undefined }));
   }
 
   function validate() {
     const newErrors = {};
-    // amount must be > 0
+  
     if (!amount || Number(amount) <= 0) {
       newErrors.amount = "This field is required";
     }
-    // name required
+  
     if (!name.trim()) {
       newErrors.name = "This field is required";
     }
-    // email required + regex
+    
     const emailTrim = email.trim();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailTrim) {
