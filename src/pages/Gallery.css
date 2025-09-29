@@ -4,7 +4,7 @@
   min-height: 100vh;        /* Full screen height */
   padding: 2rem;
   text-align: center;
-  background-image: url("C:\Users\GAYATRI\OneDrive\Desktop\temple\DhabaleshwarTemple\src\assest\gallery\bg.png");
+  background-image: url("../assest/gallery/bg.png");
   background-size: cover;          /* Ensures full coverage */
  background-position: center;
   background-repeat: no-repeat;
