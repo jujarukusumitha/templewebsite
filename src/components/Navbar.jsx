@@ -40,6 +40,7 @@ function Navbar() {
         <li><Link to="/events">Events</Link></li>
         <li><Link to="/gallery">Gallery</Link></li>
         <li><Link to="/contact">Contact</Link></li>
+         <li><Link to="/donation">Donation</Link></li>
       </ul>
     </nav>
   );
