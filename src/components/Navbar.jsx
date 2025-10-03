@@ -1,13 +1,19 @@
 import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import "./Navbar.css";
 
 function Navbar() {
-         const [isHeroInView, setIsHeroInView] = useState(true);
-          const location = useLocation();
+  const [isHeroInView, setIsHeroInView] = useState(true);
+  const [isOpen, setIsOpen] = useState(false);
+  const location = useLocation();
 
-  
-    useEffect(() => {
-      setIsHeroInView(true); 
+  // Toggle mobile menu
+  const toggleMenu = () => {
+    setIsOpen(!isOpen);
+  };
+
+  useEffect(() => {
+    setIsHeroInView(true); 
     const target = document.querySelector(".hero");
 
     const observer = new IntersectionObserver(
@@ -16,31 +22,40 @@ function Navbar() {
           setIsHeroInView(entry.isIntersecting);
         });
       },
-      {
-        threshold: 0.1, // trigger when at least 10% is visible
-      }
+      { threshold: 0.1 }
     );
 
-    if (target) {
-      observer.observe(target);
-    }
+    if (target) observer.observe(target);
 
     return () => {
       if (target) observer.unobserve(target);
     };
   }, [location.pathname]);
-  console.log(isHeroInView)
+
   return (
     <nav className={`navbar ${isHeroInView ? "transparent" : "colored"}`}>
-      
-      <h2 className="logo"> 🛕Dhabaleswar Temple</h2>
-      <ul>
-        <li><Link to="/">Home</Link></li>
-        <li><Link to="/about">About </Link></li>
-        <li><Link to="/events">Events</Link></li>
-        <li><Link to="/gallery">Gallery</Link></li>
-        <li><Link to="/contact">Contact</Link></li>
-      </ul>
+      <div className="navbar-container">
+        <h2 className="logo">🛕 Dhabaleswar Temple</h2>
+
+        {/* Hamburger for mobile */}
+        <div
+          className={`hamburger ${isOpen ? "active" : ""}`}
+          onClick={toggleMenu}
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        {/* Navbar Menu */}
+        <ul className={`navbar-menu ${isOpen ? "show" : "hidden-menu"}`}>
+          <li><Link to="/" onClick={() => setIsOpen(false)}>Home</Link></li>
+          <li><Link to="/about" onClick={() => setIsOpen(false)}>About</Link></li>
+          <li><Link to="/events" onClick={() => setIsOpen(false)}>Events</Link></li>
+          <li><Link to="/gallery" onClick={() => setIsOpen(false)}>Gallery</Link></li>
+          <li><Link to="/contact" onClick={() => setIsOpen(false)}>Contact</Link></li>
+        </ul>
+      </div>
     </nav>
   );
 }
