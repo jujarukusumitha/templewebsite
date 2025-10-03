@@ -5,7 +5,7 @@ import { FaPrayingHands } from "react-icons/fa";
 import { FaHandHoldingHeart } from "react-icons/fa";
 import templeInside from '../assest/templeInside.jpg'
 import flowerPattern from '../assest/flower-pattern.svg';
-import DonationSection from "../components/DonationSection";
+
 
 function Home() {
     const [filter, setFilter] = useState("All");
