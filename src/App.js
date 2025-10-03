@@ -8,6 +8,8 @@ import Events from "./pages/Events";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
 
+import DonationArchive from "./components/Donation/DonationArchive/DonationArchive";
+import DonationForm from "./components/Donation/DonationForm/DonationForm";
 
 function App() {
   return (
@@ -20,6 +22,9 @@ function App() {
         <Route path="/events" element={<Events />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/donation" element={<DonationArchive/>} />
+         <Route path="/donationform" element={<DonationForm/>} />
+    
       </Routes>
       <Footer />
     </div>

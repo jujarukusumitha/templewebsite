@@ -34,28 +34,16 @@ function Navbar() {
 
   return (
     <nav className={`navbar ${isHeroInView ? "transparent" : "colored"}`}>
-      <div className="navbar-container">
-        <h2 className="logo">🛕 Dhabaleswar Temple</h2>
-
-        {/* Hamburger for mobile */}
-        <div
-          className={`hamburger ${isOpen ? "active" : ""}`}
-          onClick={toggleMenu}
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-
-        {/* Navbar Menu */}
-        <ul className={`navbar-menu ${isOpen ? "show" : "hidden-menu"}`}>
-          <li><Link to="/" onClick={() => setIsOpen(false)}>Home</Link></li>
-          <li><Link to="/about" onClick={() => setIsOpen(false)}>About</Link></li>
-          <li><Link to="/events" onClick={() => setIsOpen(false)}>Events</Link></li>
-          <li><Link to="/gallery" onClick={() => setIsOpen(false)}>Gallery</Link></li>
-          <li><Link to="/contact" onClick={() => setIsOpen(false)}>Contact</Link></li>
-        </ul>
-      </div>
+      
+      <h2 className="logo"> 🛕Dhabaleswar Temple</h2>
+      <ul>
+        <li><Link to="/">Home</Link></li>
+        <li><Link to="/about">About </Link></li>
+        <li><Link to="/events">Events</Link></li>
+        <li><Link to="/gallery">Gallery</Link></li>
+        <li><Link to="/contact">Contact</Link></li>
+         <li><Link to="/donation">Donation</Link></li>
+      </ul>
     </nav>
   );
 }
