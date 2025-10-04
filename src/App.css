@@ -11,52 +11,6 @@ body {
   box-sizing: border-box;
 }
 
-/* Navbar */
-
-.transparent{
-  background-color: transparent;
-}
-
-.transparent > ul > li > a:hover {
-  color: yellow;
-}
-
-.colored {
-  background: linear-gradient(90deg, rgba(253, 190, 87, 1) 0%, rgba(252, 187, 88, 1) 10%, rgba(244, 119, 40, 1) 40%, rgba(244, 119, 40, 1) 100%);
-}
-.navbar {
-  position: fixed;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0.6rem;
-  width: 99vw; /* ensure full width */
-  top: 0;      /* stick to top */
-  left: 0;
-  z-index: 1000; /* stay above content */
-}
-.navbar .logo {
-   font-family: "Crimson Text", serif;
-   color: #FFF5E1; 
-   font-weight: 800;
-   font-size: 1.4rem;
-   letter-spacing: 1px;
-  }
-.navbar ul { 
-  display: flex; 
-  gap: 1.5rem; list-style: none;
- }
-.navbar a {
-   font-family: "Crimson Text", serif;
-  color: #FFF5E1; 
-  font-size: 17px;
-  text-decoration: none;
-  font-weight: 800;
-   transition: color 0.3s;
-}
-.navbar a:hover {
-  color:  #FFF5E1; /* Gold hover */
-}
 /* Hero Section */
 .hero {
    background: url("./assest/templeImage1.jpeg") no-repeat center/cover;
@@ -85,10 +39,10 @@ body {
 .hero p { font-size: 1.2rem; margin-bottom: 1rem; }
 .hero-btn {
   padding: 0.7rem 1.5rem; 
-  background: #F05522; 
+  background: linear-gradient(135deg, #FFD700, #F05522);
   color: white; 
-   font-weight: 700;
-   border-radius: 10px;
+  font-weight: 700;
+  border-radius: 10px;
   text-decoration:none; 
   border-radius: 8px; 
   transition: background 0.3s;
@@ -97,9 +51,9 @@ body {
   animation-delay:0.6s; 
   border: none;       /* removes the black border */
   }
-
-  .hero-btn:hover{
-    color: yellow;
+.hero-btn:hover{
+  background: linear-gradient(135deg, #F05522,#FFD700);
+  transform: translateY(-2px);
   }
   /* Donation Button + Modal Styles*/
 .donate-btn {
@@ -482,7 +436,7 @@ background-color:#F05522;
 
 .card button {
   font-family: 'Crimson Text', serif; /* Elegant, readable */
-  background: #F05522;
+   background: linear-gradient(135deg, #FFD700, #F05522);
     color: white;
     border-radius: 10px;
     border: 0;
@@ -493,9 +447,9 @@ background-color:#F05522;
   transition: all 0.3s ease;
 }
 .card button:hover {
-  background: #c5451b;
-   color: #fff; /* Cream text */
-}
+  background: linear-gradient(135deg, #F05522,#FFD700);
+  transform: translateY(-2px);
+   }
 /* Modal */
 .modal {
   display: flex;
@@ -526,7 +480,6 @@ background-color:#F05522;
   cursor: pointer;
   color: #ff4444;
 }
-
 .stay-informed-section {
   text-align: center;
   padding: 2rem 1rem; 

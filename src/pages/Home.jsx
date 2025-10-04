@@ -5,6 +5,10 @@ import { FaPrayingHands } from "react-icons/fa";
 import { FaHandHoldingHeart } from "react-icons/fa";
 import templeInside from '../assest/templeInside.jpg'
 import flowerPattern from '../assest/flower-pattern.svg';
+/*import DonationSection from "../components/DonationSection";*/
+import HomeGallery from "../components/HomeGallery";
+
+
 
 
 function Home() {
@@ -189,7 +193,7 @@ function Home() {
       />
     </div>
     <div className="hours-card-text">
-      <h2>Operating Hours</h2>
+      <h2>ॐ Operating Hours ॐ</h2>
       <p>
         A Sacred Journey of Prayer and Worship at<strong> Dhabaleswar Temple </strong>
         Experience Divine Peace and Blessings.
@@ -247,6 +251,8 @@ function Home() {
     ))}
   </div>
 </section>
+
+{/* Stay Informed Section */}
 {/* Festival Modal */}
       {selectedFestival && (
         <div className="modal" onClick={() => setSelectedFestival(null)}>
@@ -262,7 +268,10 @@ function Home() {
           </div>
         </div>
       )}
-{/* Stay Informed Section */}
+      
+      {/* Gallery Section */}
+      <HomeGallery />
+
 <section className="stay-informed-section">
   <h3>ॐ STAY INFORMED AND INSPIRED ॐ</h3>
   <h2>Connect with Us</h2>
