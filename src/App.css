@@ -44,12 +44,15 @@ body {
   }
 .navbar ul { 
   display: flex; 
-  gap: 1.5rem; list-style: none;
+  gap: 1.7rem;
+   list-style: none;
+   padding: 10px;
+   
  }
 .navbar a {
    font-family: "Crimson Text", serif;
   color: #FFF5E1; 
-  font-size: 17px;
+  font-size: 19px;
   text-decoration: none;
   font-weight: 800;
    transition: color 0.3s;
@@ -85,10 +88,10 @@ body {
 .hero p { font-size: 1.2rem; margin-bottom: 1rem; }
 .hero-btn {
   padding: 0.7rem 1.5rem; 
-  background: #F05522; 
+  background: linear-gradient(135deg, #FFD700, #F05522);
   color: white; 
-   font-weight: 700;
-   border-radius: 10px;
+  font-weight: 700;
+  border-radius: 10px;
   text-decoration:none; 
   border-radius: 8px; 
   transition: background 0.3s;
@@ -97,9 +100,9 @@ body {
   animation-delay:0.6s; 
   border: none;       /* removes the black border */
   }
-
-  .hero-btn:hover{
-    color: yellow;
+.hero-btn:hover{
+  background: linear-gradient(135deg, #F05522,#FFD700);
+  transform: translateY(-2px);
   }
   /* Donation Button + Modal Styles*/
 .donate-btn {
@@ -615,213 +618,6 @@ font-size: 2.8rem;
 @media (max-width: 768px) {
   .stay-informed-card {
     flex-direction: column; /* stack vertically on mobile */
-    max-width: 90%;
-  }
-}
-/* 🌸 About Section Card */
-.about-card-section {
-  display: flex;
-  justify-content: center;
-  margin: 50px 20px;
-}
-.about-card {
-  display: flex;
-  align-items: flex-start;
-  background: #fffdf7;
-  border: 2px solid #f6d100;
-  border-radius: 12px;
-  padding: 30px;
-  max-width: 1100px;
-  gap: 25px;
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
-}
-.about-card .about-card-img {
-  width: 320px;
-  height: auto;
-  border-radius: 8px;
-  object-fit: cover;
-}
-.about-card .about-card-text {
-  flex: 1;
-}
-.about-card .about-subtitle {
-  color: #b22222;
-  font-weight: 600;
-  font-size: 16px;
-  text-transform: uppercase;
-  margin-bottom: 8px;
-}
-.about-card .about-title {
-  font-size: 28px;
-  font-weight: 800;
-  color: #7b0000;
-  margin-bottom: 15px;
-}
-.about-card p {
-  font-size: 16px;
-  line-height: 1.6;
-  color: #333;
-  margin-bottom: 12px;
-}
-.about-card h3 {
-  font-size: 20px;
-  color: #7b0000;
-  margin-top: 15px;
-  margin-bottom: 5px;
-}
-/* 📱 Responsive */
-@media (max-width: 900px) {
-  .about-card {
-    flex-direction: column;
-    text-align: center;
-    padding: 20px;
-  }
-  .about-card-img {
-    width: 90%;
-    margin-bottom: 20px;
-  }
-}
-/* 🌟 Key Highlights Section */
-.highlights-card-section {
-  display: flex;
-  justify-content: center;
-  margin: 60px 20px;
-}
-.highlights-card {
-  display: flex;
-  align-items: center;
-  background: #fffdf7;           /* soft cream background */
-  border: 2px solid #f6d100;     /* golden border */
-  border-radius: 12px;
-  padding: 30px;
-  max-width: 1100px;
-  gap: 25px;
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.highlights-card-img {
-  width: 320px;
-  height: auto;
-  border-radius: 8px;
-  object-fit: cover;
-}
-.highlights-card-text {
-  flex: 1;
-}
-.highlights-title {
-  font-size: 26px;
-  font-weight: 800;
-  color: #7b0000;   /* temple red */
-  margin-bottom: 15px;
-}
-.highlights-card-text p {
-  font-size: 16px;
-  line-height: 1.7;
-  color: #333;
-}
-/* 📱 Responsive */
-@media (max-width: 900px) {
-  .highlights-card {
-    flex-direction: column;
-    text-align: center;
-    padding: 20px;
-  }
-  .highlights-card-img {
-    width: 90%;
-    margin-bottom: 20px;
-  }
-}
-/* 🌟 Specialties Card in About Page */
-.specialties-card {
-  background: #fffdf7;
-  border: 2px solid #f6d100;
-  border-radius: 12px;
-  padding: 40px 20px;
-  max-width: 1100px;
-  margin: 40px auto;
-  text-align: center;
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
-}
-.specialties-title {
-  font-size: 28px;
-  font-weight: 800;
-  color: #7b0000;
-  margin-bottom: 20px;
-}
-/* Tabs */
-.specialties-tabs {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  margin-bottom: 25px;
-  flex-wrap: wrap;
-}
-.specialty-tab {
-  background: #fff;
-  border: 2px solid #f6d100;
-  border-radius: 6px;
-  padding: 10px 20px;
-  cursor: pointer;
-  font-size: 16px;
-  font-weight: 600;
-  color: #7b0000;
-  transition: all 0.3s ease;
-}
-.specialty-tab:hover {
-  background: #f6d100;
-  color: #000;
-}
-.specialty-tab.active {
-  background: #7b0000;
-  color: #fff;
-  border-color: #7b0000;
-}
-/* Content */
-.specialties-content p {
-  font-size: 16px;
-  line-height: 1.6;
-  color: #333;
-  margin: 0 auto;
-  max-width: 700px;
-}
-/* Events List & Cards */
-.events-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
-  padding: 0 20px 60px;
-}
-.event-card {
-  background-color: white;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  padding: 25px 20px;
-  max-width: 300px;
-  text-align: left;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-.event-card h2 {
-  font-family: 'Cinzel', serif;
-  font-size: 1.5rem;
-  margin-bottom: 10px;
-  color: #1a1a1a;
-}
-.event-card p {
-  margin-bottom: 10px;
-  font-size: 1rem;
-  color: #555;
-}
-.event-card p strong {
-  color: #000;
-}
-/* Responsive Design */
-@media (max-width: 768px) {
-  .events-list {
-    flex-direction: column;
-    align-items: center;
-  }
-  .event-card {
     max-width: 90%;
   }
 }

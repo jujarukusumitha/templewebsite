@@ -7,6 +7,10 @@ import templeInside from '../assest/templeInside.jpg'
 import flowerPattern from '../assest/flower-pattern.svg';
 import Services from "./Services/Services";
 import Ourfestival from "./Ourfestival/Ourfestival";
+/*import DonationSection from "../components/DonationSection";*/
+import HomeGallery from "../components/HomeGallery";
+
+
 
 
 function Home() {
@@ -92,7 +96,7 @@ function Home() {
       />
     </div>
     <div className="hours-card-text">
-      <h2>Operating Hours</h2>
+      <h2>ॐ Operating Hours ॐ</h2>
       <p>
         A Sacred Journey of Prayer and Worship at<strong> Dhabaleswar Temple </strong>
         Experience Divine Peace and Blessings.
