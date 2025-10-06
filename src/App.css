@@ -271,6 +271,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  
   gap: 30px;
 }
 
@@ -278,7 +279,7 @@ body {
 .card {
   background: #fffdf8;
   padding: 30px;
-  width: 310px;
+  width: 350px;
   box-shadow: 0 8px 20px rgba(0,0,0,0.1);
   transition: transform 0.3s, box-shadow 0.3s;
 }
@@ -309,11 +310,16 @@ body {
 /* Responsive */
 @media (max-width: 1000px) {
   .card-container {
-    flex-direction: column;
-    align-items: center;
+    display: flex;
+
+  justify-content: center;
+ 
+
+    
   }
   .card {
     width: 90%;
+
   }
 }
 
@@ -415,12 +421,14 @@ body {
   border: 2px solid #F05522
 }
 .festival-buttons button:hover {
-  background-color:#F05522;
+ background: linear-gradient(135deg, #F05522,#FFD700);
   color: #fff;
+  border: none;
 }
 .festival-buttons button.active {
-background-color:#F05522;
+background: linear-gradient(135deg, #FFD700, #F05522);
   color: #fff;
+  border: none;
 }
 /* Festival Section */
 .festivals {
@@ -482,7 +490,7 @@ background-color:#F05522;
 
 .card button {
   font-family: 'Crimson Text', serif; /* Elegant, readable */
-  background: #F05522;
+   background: linear-gradient(135deg, #FFD700, #F05522);
     color: white;
     border-radius: 10px;
     border: 0;
@@ -493,7 +501,7 @@ background-color:#F05522;
   transition: all 0.3s ease;
 }
 .card button:hover {
-  background: #c5451b;
+ background: linear-gradient(135deg, #F05522,#FFD700);
    color: #fff; /* Cream text */
 }
 /* Modal */
@@ -519,6 +527,19 @@ background-color:#F05522;
   text-align: left;
   position: relative;
 }
+.modal-content p{
+color: #F05522;
+}
+.modal-content h2 {
+  background: linear-gradient(182deg, #FFD700,#F05522);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; 
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
 .close {
   position: absolute;
   top: 10px; right: 15px;
@@ -526,7 +547,9 @@ background-color:#F05522;
   cursor: pointer;
   color: #ff4444;
 }
-
+.close:hover{
+color:#8d2e0f;
+}
 .stay-informed-section {
   text-align: center;
   padding: 2rem 1rem; 
