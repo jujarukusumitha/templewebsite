@@ -31,8 +31,8 @@ function Footer() {
 
         {/* Right Side - Privacy & Terms */}
         <div className="footer-right">
-          <a href="/privacy">Privacy Policy</a>
-          <a href="/terms">Terms & Conditions</a>
+          
+          <a href="/sloka">Sloka / Mantra</a>
         </div>
 
       </div>

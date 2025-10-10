@@ -45,9 +45,10 @@
 .footer-right a {
   color: #FFF5E1;
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
   font-weight: 600;
   transition: color 0.3s;
+
 }
 
 /* Responsive for mobile */
