@@ -6,7 +6,7 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  padding: 50px 20px;   /* spacing around content */
+  padding: 50px 20px; /* spacing around content */
   position: relative;
 }
 
@@ -45,7 +45,7 @@
   z-index: 0; /* ensures content stays above the glow */
   background: white;
   padding: 10px;
-  width: 300px;     /* fixed width */
+  width: 300px; /* fixed width */
   max-width: 300px;
   text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -58,11 +58,11 @@
   inset: 0; /* cover entire card */
   padding: 2px; /* thickness of border */
   border-radius: 12px;
-  background: linear-gradient(45deg, #ff6a00, #ffdd00);
+  background: linear-gradient(45deg, #ffdd00);
   background-size: 300% 300%;
   animation: shine 5s linear infinite;
-  -webkit-mask: 
-    linear-gradient(#fff 0 0) content-box, 
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
     linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
@@ -130,7 +130,7 @@
   font-size: 2.2rem;
   margin: 30px 0 15px;
   text-align: center;
-  color: #F05522;   /* Orange color */
+  color: #F05522; /* Orange color */
   text-transform: uppercase;
   letter-spacing: 2px;
 }
@@ -142,42 +142,68 @@
   line-height: 1.6;
   color: #333;
   text-align: center;
-  font-style: normal;  
-  font-weight: 400;    
+  font-style: normal;
+  font-weight: 400;
   font-family: 'Arial', sans-serif;
 }
-
 /* ============================= */
-/* Responsive Design */
+/* Responsive font sizes for mobile */
+/* ============================= */
+@media (max-width: 768px) {
+  .page h1 {
+    font-size: 1.5rem; /* smaller heading for phones */
+    margin: 20px 0 10px;
+  }
+  .page p {
+    font-size: 0.95rem; /* smaller paragraph text */
+    line-height: 1.4;
+    padding: 0 10px; /* small padding for better spacing on mobile */
+  }
+}
+/* ============================= */
+/* Responsive Design for Mobile */
 /* ============================= */
 @media (max-width: 768px) {
   .events-list {
     flex-direction: column;
     align-items: center;
   }
+
+  /* Smaller event card text */
+  .event-card h2 {
+    font-size: 1.2rem; /* smaller title */
+  }
+
+  .event-card p.date {
+    font-size: 0.9rem; /* smaller date */
+  }
+
+  .event-card p {
+    font-size: 0.9rem; /* smaller description */
+  }
+
+  .event-card {
+    width: 90%; /* fit phone screen width */
+    padding: 8px;
+  }
+
+  .event-image {
+    height: 150px; /* smaller image height */
+  }
+
   /* Hero text for Events Page */
-.events-hero .hero-content p {
-  color: #ffffff;  /* White paragraph */
-  font-size: 1.2rem;
-  max-width: 800px;
-  margin: 0 auto;
-  line-height: 1.6;
-  text-align: center;
-}
+  .events-hero .hero-content h1 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 1.8rem;
+  }
 
-.events-hero .hero-content h1 {
-  color: #ffffff; /* White heading */
-  text-align: center;
-}
-/* Only the hero paragraph for Events page */
-.events-hero .hero-content p {
-  color: #ffffff;  /* White text */
-  font-size: 1.2rem;
-  max-width: 800px;
-  margin: 0 auto;
-  line-height: 1.6;
-  text-align: center;
-}
-
-
+  .events-hero .hero-content p {
+    color: #ffffff;
+    font-size: 1rem;
+    max-width: 90%;
+    margin: 0 auto;
+    line-height: 1.4;
+    text-align: center;
+  }
 }
