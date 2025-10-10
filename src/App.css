@@ -44,12 +44,15 @@ body {
   }
 .navbar ul { 
   display: flex; 
-  gap: 1.5rem; list-style: none;
+  gap: 1.7rem;
+   list-style: none;
+   padding: 10px;
+   
  }
 .navbar a {
    font-family: "Crimson Text", serif;
   color: #FFF5E1; 
-  font-size: 17px;
+  font-size: 19px;
   text-decoration: none;
   font-weight: 800;
    transition: color 0.3s;
@@ -85,10 +88,10 @@ body {
 .hero p { font-size: 1.2rem; margin-bottom: 1rem; }
 .hero-btn {
   padding: 0.7rem 1.5rem; 
-  background: #F05522; 
+  background: linear-gradient(135deg, #FFD700, #F05522);
   color: white; 
-   font-weight: 700;
-   border-radius: 10px;
+  font-weight: 700;
+  border-radius: 10px;
   text-decoration:none; 
   border-radius: 8px; 
   transition: background 0.3s;
@@ -97,9 +100,9 @@ body {
   animation-delay:0.6s; 
   border: none;       /* removes the black border */
   }
-
-  .hero-btn:hover{
-    color: yellow;
+.hero-btn:hover{
+  background: linear-gradient(135deg, #F05522,#FFD700);
+  transform: translateY(-2px);
   }
   /* Donation Button + Modal Styles*/
 .donate-btn {
@@ -271,6 +274,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  
   gap: 30px;
 }
 
@@ -278,7 +282,7 @@ body {
 .card {
   background: #fffdf8;
   padding: 30px;
-  width: 310px;
+  width: 350px;
   box-shadow: 0 8px 20px rgba(0,0,0,0.1);
   transition: transform 0.3s, box-shadow 0.3s;
 }
@@ -309,11 +313,16 @@ body {
 /* Responsive */
 @media (max-width: 1000px) {
   .card-container {
-    flex-direction: column;
-    align-items: center;
+    display: flex;
+
+  justify-content: center;
+ 
+
+    
   }
   .card {
     width: 90%;
+
   }
 }
 
@@ -415,12 +424,14 @@ body {
   border: 2px solid #F05522
 }
 .festival-buttons button:hover {
-  background-color:#F05522;
+ background: linear-gradient(135deg, #F05522,#FFD700);
   color: #fff;
+  border: none;
 }
 .festival-buttons button.active {
-background-color:#F05522;
+background: linear-gradient(135deg, #FFD700, #F05522);
   color: #fff;
+  border: none;
 }
 /* Festival Section */
 .festivals {
@@ -482,7 +493,7 @@ background-color:#F05522;
 
 .card button {
   font-family: 'Crimson Text', serif; /* Elegant, readable */
-  background: #F05522;
+   background: linear-gradient(135deg, #FFD700, #F05522);
     color: white;
     border-radius: 10px;
     border: 0;
@@ -493,7 +504,7 @@ background-color:#F05522;
   transition: all 0.3s ease;
 }
 .card button:hover {
-  background: #c5451b;
+ background: linear-gradient(135deg, #F05522,#FFD700);
    color: #fff; /* Cream text */
 }
 /* Modal */
@@ -519,6 +530,19 @@ background-color:#F05522;
   text-align: left;
   position: relative;
 }
+.modal-content p{
+color: #F05522;
+}
+.modal-content h2 {
+  background: linear-gradient(182deg, #FFD700,#F05522);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; 
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
 .close {
   position: absolute;
   top: 10px; right: 15px;
@@ -526,7 +550,9 @@ background-color:#F05522;
   cursor: pointer;
   color: #ff4444;
 }
-
+.close:hover{
+color:#8d2e0f;
+}
 .stay-informed-section {
   text-align: center;
   padding: 2rem 1rem; 

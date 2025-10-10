@@ -147,7 +147,7 @@
   font-family: 'Arial', sans-serif;
 }
 /* ============================= */
-/* Responsive font sizes for mobile */
+/* Responsive heading part*/
 /* ============================= */
 @media (max-width: 768px) {
   .page h1 {
@@ -161,7 +161,7 @@
   }
 }
 /* ============================= */
-/* Responsive Design for Mobile */
+/* Responsive Design  card part */
 /* ============================= */
 @media (max-width: 768px) {
   .events-list {

@@ -4,6 +4,7 @@
   min-height: 100vh;        /* Full screen height */
   padding: 2rem;
   text-align: center;
+  /*background-image: url("C:\Users\GAYATRI\OneDrive\Desktop\temple\DhabaleshwarTemple\src\assest\gallery\bg.png");*/
   background-image: url("../assest/gallery/bg.png");
   background-size: cover;          /* Ensures full coverage */
  background-position: center;
@@ -20,7 +21,7 @@
   100% { background-position: top bottom; }
 }
 .gallery-section h2 {
-font-family: 'Crimsom Text', serif;
+  font-family: 'Crimsom Text', serif;
   font-size: 2rem;
   margin-bottom: 0.5rem;
   color: #F05522;
@@ -53,17 +54,18 @@ font-family: 'Crimsom Text', serif;
 
 /* See More Button */
 .see-more-btn  {
-  background-color: #F05522;
-  color: #fff5e1;
+  background: linear-gradient(135deg, #FFD700, #F05522);
+  color: white;
   border: none;
-  padding: 10px 20px;
-  cursor: pointer;
+  padding: 10px 18px;
   border-radius: 10px;
-  font-size: 1rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s;
 }
 .see-more-btn:hover {
-  background-color: #E74C3C;
-  transform: scale(1.05);
+ background: linear-gradient(135deg, #F05522,#FFD700);
+  transform: translateY(-2px);
 }
 
 /* Lightbox */
@@ -91,7 +93,6 @@ font-family: 'Crimsom Text', serif;
   font-weight: bold;
   cursor: pointer;
 }
-.close:hover {color: white;}
 .nav-btn {
   position: absolute;
   top: 50%;
@@ -131,14 +132,52 @@ font-family: 'Crimsom Text', serif;
 
 /* Keyframes */
 @keyframes fadeInUp {
-  0% {
-    opacity: 0;
-    transform: translateY(20px);
+  0% { opacity: 0; transform: translateY(20px); }
+  100% {opacity: 1;transform: translateY(0);}}
+
+/* Mobile Media Queries */
+@media (max-width: 768px) {
+  .gallery-section {
+    padding: 1rem;
   }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }}
+  .gallery-section h2 {
+    font-size: 1.5rem;
+  }
+  .gallery-section p {
+    font-size: 1rem;
+  }
+  .gallery-item img {
+    height: 120px;
+  }
+  .see-more-btn {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+  .nav-btn {
+    font-size: 1.2rem;
+    padding: 8px;
+  }
+  .prev { left: 10px; }
+  .next { right: 10px; }
+}
 
-
+@media (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px;
+  }
+  .gallery-item img {
+    height: 100px;
+  }
+  .gallery-section h2 {
+    font-size: 1.3rem;
+  }
+  .gallery-section p {
+    font-size: 0.9rem;
+  }
+  .see-more-btn {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+}
 
