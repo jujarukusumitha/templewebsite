@@ -8,10 +8,7 @@ import flowerPattern from '../assest/flower-pattern.svg';
 import Services from "./Services/Services";
 import Ourfestival from "./Ourfestival/Ourfestival";
 /*import DonationSection from "../components/DonationSection";*/
-import HomeGallery from "../components/HomeGallery";
-
-
-
+import HomeGallery from "../components/HomeGallery/HomeGallery";
 
 function Home() {
     const [filter, setFilter] = useState("All");
@@ -124,9 +121,11 @@ function Home() {
 </section>
  {/* Festivals Section with Buttons */}
 <Ourfestival/>
+{/* Gallery Section */}
+      <HomeGallery />
 {/* Stay Informed Section */}
 <section className="stay-informed-section">
-  <h3>ॐ STAY INFORMED AND INSPIRED ॐ</h3>
+   <h3>ॐ STAY INFORMED AND INSPIRED ॐ</h3>
   <h2>Connect with Us</h2>
 
   <div className="stay-informed-card">
@@ -140,8 +139,8 @@ function Home() {
       />
       <div className="stay-text">
         <p>For Assistance, Reach Out to Our HELPLINE!</p>
-        <h4>Phone: +91 9876543210</h4>
-        <h4>Email: info@temple.com</h4>
+        <h4>Phone: +91 9337287145</h4>
+        <h4>Email: chaitanyarana4@gmail.com</h4>
       </div>
     </div>
 
@@ -158,7 +157,7 @@ function Home() {
       <div className="stay-text">
         <p>Visit Us at:</p>
         <h4>Dhabaleswar Temple</h4>
-        <h4>Gurujanga, Khurda, Odisha, India</h4>
+        <h4>Gurujanga, Khurda, Odisha, India, 752055</h4>
       </div>
     </div>
 
