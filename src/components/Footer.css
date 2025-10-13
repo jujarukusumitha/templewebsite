@@ -33,7 +33,7 @@
 }
 
 .footer-center a:hover ,.footer-right a:hover {
-  color: #FFD700; /* gold hover */
+  color: #FFD700; 
 }
 
 /* Right */
@@ -45,10 +45,18 @@
 .footer-right a {
   color: #FFF5E1;
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
   font-weight: 600;
   transition: color 0.3s;
+
 }
+
+.footer-right .active-link {
+  color:yellow;
+
+
+}
+
 
 /* Responsive for mobile */
 @media (max-width: 768px) {

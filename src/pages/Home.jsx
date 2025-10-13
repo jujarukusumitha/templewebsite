@@ -84,41 +84,48 @@ function Home() {
 {/* Operating Hours Section as a Card */}
 
 <section className="hours-section">
-  <div className="hours-card">
-  
-        <div className="hours-card-image">
+  <div className="hours-container">
+    <div className="hours-left">
       <img
         src={templeInside}
-        alt="Dhabaleswar Temple Operating Hours"
+        alt="Dhabaleswar Temple"
+        className="hours-image"
       />
     </div>
-    <div className="hours-card-text">
+
+    <div className="hours-right">
       <h2>ॐ Operating Hours ॐ</h2>
       <p>
-        A Sacred Journey of Prayer and Worship at<strong> Dhabaleswar Temple </strong>
-        Experience Divine Peace and Blessings.
-        Whether it’s an early morning prayer or evening worship, our temple is
-        ready to serve you with divine blessings at every moment.
+        A Sacred Journey of Prayer and Worship at <strong className="templedhabal">Dhabaleswar Temple</strong>.
+        Experience Divine Peace and Blessings. Whether it’s an early morning prayer or
+        evening worship, our temple is ready to serve you with divine blessings at every moment.
       </p>
-      {/* Temple Opening & Closing Times */}
-      <h3>Temple Timings</h3>
-      <ul>
-        <li>Morning Opening: 5:00 am</li>
-        <li>Afternoon Closing: 2:00 pm</li>
-        <li>Evening Opening: 5:00 pm</li>
-        <li>Evening Closing: 9:00 pm</li>
-      </ul>
-      {/* Puja / Arti Schedule */}
-      <h3>Puja Schedule</h3>
-      <ul>
-        <li>Morning Arti: 5:00 am – 5:30 am</li>
-        <li>Afternoon Puja: 12:30 pm – 1:00 pm</li>
-        <li>Evening Arti: 6:00 pm – 6:30 pm</li>
-      </ul>
-      
+
+      <div className="hours-cards">
+        <div className="hours-subcard">
+          <h3>Temple Timings</h3>
+          <ul>
+            <li>Morning Opening: 5:00 am</li>
+            <li>Afternoon Closing: 2:00 pm</li>
+            <li>Evening Opening: 5:00 pm</li>
+            <li>Evening Closing: 9:00 pm</li>
+          </ul>
+        </div>
+
+        <div className="hours-subcard">
+          <h3>Puja Schedule</h3>
+          <ul>
+            <li>Morning Arti: 5:00 am – 5:30 am</li>
+            <li>Afternoon Puja: 12:30 pm – 1:00 pm</li>
+            <li>Evening Arti: 6:00 pm – 6:30 pm</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </div>
 </section>
+
+
  {/* Festivals Section with Buttons */}
 <Ourfestival/>
 {/* Gallery Section */}
@@ -144,8 +151,7 @@ function Home() {
       </div>
     </div>
 
-    {/* donation section */}
-    {/* <DonationSection/> */}
+
 
     {/* Address Part */}
     <div className="stay-center">

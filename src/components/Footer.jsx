@@ -2,8 +2,13 @@
 import React from "react";
 import { FaFacebookF, FaTwitter, FaInstagram, FaYoutube } from "react-icons/fa";
 import "./Footer.css";
+import { Link, useLocation } from "react-router-dom";
 
 function Footer() {
+  const location = useLocation();
+  const getLinkClass = (path) => {
+    return location.pathname === path ? "active-link" : "";
+  };
   return (
     <footer className="footer">
       <div className="footer-content">
@@ -29,10 +34,9 @@ function Footer() {
           </a>
         </div>
 
-        {/* Right Side - Privacy & Terms */}
+    
         <div className="footer-right">
-          <a href="/privacy">Privacy Policy</a>
-          <a href="/terms">Terms & Conditions</a>
+           <Link to="/sloka" className={getLinkClass("/sloka")}>Sloka / Mantra</Link>
         </div>
 
       </div>
