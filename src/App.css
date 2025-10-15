@@ -10,6 +10,130 @@ body {
   margin: 0;
   box-sizing: border-box;
 }
+.email-link {
+  color: #F05522;              
+  text-decoration: none;       
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.email-link:hover {
+  color: #c33d15;              
+  text-decoration: underline;  
+}
+
+/* Section Wrapper */
+.hours-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 10px;
+  background-color: #fffdf8;
+  margin-left: -50px;
+}
+
+.hours-container {
+  display: flex;
+  max-width: 1100px;
+  align-items: flex-start;
+  gap: -50px;
+}
+
+/* Left side image */
+.hours-left {
+  flex: 1;
+}
+
+.hours-image {
+  width: 90%;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  margin-left: -100px;
+}
+
+/* Right side text */
+.hours-right {
+  flex: 1.2;
+}
+
+.hours-right h2 {
+  color: #F05522;
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.hours-right p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: justify;
+  font-size: 16px;
+}
+.templedhabal{
+  color:#F05522 ;
+}
+/* Two cards container */
+.hours-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap:nowrap;
+}
+
+/* Individual small cards */
+.hours-subcard {
+  flex: 1;
+  width: 320px;
+  background-color: #fff7e6;
+  border-radius: 15px;
+  padding: 20px 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.hours-subcard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.hours-subcard h3 {
+  color: #F05522;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #ffcc80;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+.hours-subcard ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  padding: 0;
+}
+
+.hours-subcard li {
+  margin-bottom: 6px;
+  color: black;
+  font-size: 16px;
+  padding: 5px;
+
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .hours-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+
+
+
+
+}
 
 /* Navbar */
 
@@ -174,6 +298,69 @@ body {
 @keyframes fadeSlideUp {
    0%{opacity:0; 
     transform:translateY(30px);} 100%{opacity:1; transform:translateY(0);} }
+@media (min-width: 1024px) and (max-width: 1279px){
+.hours-image {
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    margin-left: -0px;
+}
+.hours-container {
+    display: flex
+;
+    max-width: 900px;
+    align-items: flex-start;
+    gap: -0px;
+}
+.hours-cards {
+    display: flex
+;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.hours-subcard li {
+    margin-bottom: 6px;
+    color: black;
+    font-size: 14px;
+    padding: 5px;
+}
+    }
+    @media(max-width:768px){
+     .hours-image {
+        width: 70%;
+
+        border-radius: 20px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        margin-left: 50px;
+    }
+.hours-container {
+    display: flex
+;
+    max-width: 900px;
+    align-items: flex-start;
+    gap: -0px;
+}
+.hours-right p{
+  margin-left: 60px;
+  width: 91%;
+}
+.hours-cards {
+        width: 730px;
+        display: flex
+;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-left: 60px;
+    }
+.hours-subcard li {
+    margin-bottom: 6px;
+    color: black;
+    font-size: 14px;
+    padding: 5px;
+}
+    }
 /* Mobile adjustments */
 @media(max-width:768px){
   .hero h1 { font-size:3rem; }
@@ -326,77 +513,7 @@ body {
   }
 }
 
-/* Section Wrapper */
-.hours-section {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: #FFFFFF;
-  padding: 4rem 1rem;
-}
-/* Card */
-.hours-card {
-  display: flex;
-  flex-direction: row; /* Text left, Image right */
-  background: white;
-  justify-content: center;
-  gap: 40px;
-  overflow: hidden;
-  padding: 1.5rem;
-  width: 90vw;
-  max-height: 90vh;
-}
-/* Text Side */
-.hours-card-text {
-  font-family: 'Crimson Text', serif;
-  font-weight: 600;
-  color: var(--text-deep);
-}
-.hours-card-text h2 {
-  font-family: 'Crimson Text', serif;
-  margin: 0;
-  font-size: 2.5rem;
-  font-weight: 800;
-  color: #F05522; 
-  position: relative;
-  display: inline-block;
-}
-.hours-card-text h3 {
-  font-family: 'Crimson Text', serif;
-  font-weight: 700;
-  font-size: 1.7rem;
-  color: #E74C3C;
-  margin-bottom: 0.5rem;
-  letter-spacing: 1px;
-}
 
-.hours-card-text ul li {
-  font-family: 'Crimson Text', serif;
-  font-weight: 600;
-  list-style: square;
-  line-height: 1.6;
-  margin-left: 15px;
-  margin-bottom: 0.3rem;
-}
-.hours-card-text ul li::marker{
-  color: #E74C3C;
-}
-
-/* List / Body Text */
-.hours-card-text ul,.hours-card-text p {
-  font-family: 'Crimson Text', serif;
-  font-size: 1rem;
-  margin-bottom: 10px;
-  color: #333; /* or var(--text-deep) */
-  line-height: 1.6;
-}
-/* Image Side */
-.hours-card-image img {
-  width: 400px;
-  height: 100%;
-  border-radius: 15px;
-  object-fit: cover;
-}
 /* Mobile Responsive */
 @media (max-width: 768px) {
   .hours-card {
@@ -556,7 +673,7 @@ color:#8d2e0f;
 .stay-informed-section {
   text-align: center;
   padding: 2rem 1rem; 
-   background: #FFFFFF; 
+   
 }
 .stay-informed-section h3 {
   font-family: 'Crimson Text', serif; /* Elegant, readable */
@@ -619,5 +736,104 @@ font-size: 2.8rem;
   .stay-informed-card {
     flex-direction: column; /* stack vertically on mobile */
     max-width: 90%;
+  }
+}
+
+/* Common for all small screens */
+@media (max-width: 480px) {
+  html, body {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  .hours-section {
+    padding: 20px 10px;
+    text-align: center;
+  }
+
+  .hours-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-left: 50px;
+  }
+
+  .hours-image {
+    width: 70%;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+  }
+
+  .hours-right h2 {
+    color: #F05522;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .hours-right p {
+    width: 85%;
+    margin: 0 auto;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+
+  .hours-cards {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+  }
+
+  .hours-subcard {
+    width: 100%;
+    padding: 15px;
+  }
+}
+
+/* For screens 375px and smaller (iPhone size) */
+@media (max-width: 375px) {
+  .hours-image {
+    width: 80%;
+  }
+
+  .hours-right h2 {
+    font-size: 1.6rem;
+  }
+
+  .hours-right p {
+    width: 90%;
+    font-size: 0.85rem;
+  }
+
+  .hours-cards {
+    width: 95%;
+    gap: 15px;
+  }
+}
+
+/* For very small devices (max-width: 320px) */
+@media (max-width: 320px) {
+  .hours-image {
+    width: 85%;
+  }
+
+  .hours-right h2 {
+    font-size: 1.4rem;
+  }
+
+  .hours-right p {
+    width: 95%;
+    font-size: 0.8rem;
+  }
+
+  .hours-subcard {
+    width: 100%;
+    padding: 12px;
   }
 }

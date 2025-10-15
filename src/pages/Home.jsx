@@ -8,10 +8,7 @@ import flowerPattern from '../assest/flower-pattern.svg';
 import Services from "./Services/Services";
 import Ourfestival from "./Ourfestival/Ourfestival";
 /*import DonationSection from "../components/DonationSection";*/
-import HomeGallery from "../components/HomeGallery";
-
-
-
+import HomeGallery from "../components/HomeGallery/HomeGallery";
 
 function Home() {
     const [filter, setFilter] = useState("All");
@@ -87,46 +84,55 @@ function Home() {
 {/* Operating Hours Section as a Card */}
 
 <section className="hours-section">
-  <div className="hours-card">
-  
-        <div className="hours-card-image">
+  <div className="hours-container">
+    <div className="hours-left">
       <img
         src={templeInside}
-        alt="Dhabaleswar Temple Operating Hours"
+        alt="Dhabaleswar Temple"
+        className="hours-image"
       />
     </div>
-    <div className="hours-card-text">
+
+    <div className="hours-right">
       <h2>ॐ Operating Hours ॐ</h2>
       <p>
-        A Sacred Journey of Prayer and Worship at<strong> Dhabaleswar Temple </strong>
-        Experience Divine Peace and Blessings.
-        Whether it’s an early morning prayer or evening worship, our temple is
-        ready to serve you with divine blessings at every moment.
+        A Sacred Journey of Prayer and Worship at <strong className="templedhabal">Dhabaleswar Temple</strong>.
+        Experience Divine Peace and Blessings. Whether it’s an early morning prayer or
+        evening worship, our temple is ready to serve you with divine blessings at every moment.
       </p>
-      {/* Temple Opening & Closing Times */}
-      <h3>Temple Timings</h3>
-      <ul>
-        <li>Morning Opening: 5:00 am</li>
-        <li>Afternoon Closing: 2:00 pm</li>
-        <li>Evening Opening: 5:00 pm</li>
-        <li>Evening Closing: 9:00 pm</li>
-      </ul>
-      {/* Puja / Arti Schedule */}
-      <h3>Puja Schedule</h3>
-      <ul>
-        <li>Morning Arti: 5:00 am – 5:30 am</li>
-        <li>Afternoon Puja: 12:30 pm – 1:00 pm</li>
-        <li>Evening Arti: 6:00 pm – 6:30 pm</li>
-      </ul>
-      
+
+      <div className="hours-cards">
+        <div className="hours-subcard">
+          <h3>Temple Timings</h3>
+          <ul>
+            <li>Morning Opening: 5:00 am</li>
+            <li>Afternoon Closing: 2:00 pm</li>
+            <li>Evening Opening: 5:00 pm</li>
+            <li>Evening Closing: 9:00 pm</li>
+          </ul>
+        </div>
+
+        <div className="hours-subcard">
+          <h3>Puja Schedule</h3>
+          <ul>
+            <li>Morning Arti: 5:00 am – 5:30 am</li>
+            <li>Afternoon Puja: 12:30 pm – 1:00 pm</li>
+            <li>Evening Arti: 6:00 pm – 6:30 pm</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </div>
 </section>
+
+
  {/* Festivals Section with Buttons */}
 <Ourfestival/>
+{/* Gallery Section */}
+      <HomeGallery />
 {/* Stay Informed Section */}
 <section className="stay-informed-section">
-  <h3>ॐ STAY INFORMED AND INSPIRED ॐ</h3>
+   <h3>ॐ STAY INFORMED AND INSPIRED ॐ</h3>
   <h2>Connect with Us</h2>
 
   <div className="stay-informed-card">
@@ -140,13 +146,12 @@ function Home() {
       />
       <div className="stay-text">
         <p>For Assistance, Reach Out to Our HELPLINE!</p>
-        <h4>Phone: +91 9876543210</h4>
-        <h4>Email: info@temple.com</h4>
+        <h4>Phone: +91 9337287145</h4>
+        <h4>Email: chaitanyarana4@gmail.com</h4>
       </div>
     </div>
 
-    {/* donation section */}
-    {/* <DonationSection/> */}
+
 
     {/* Address Part */}
     <div className="stay-center">
@@ -158,7 +163,7 @@ function Home() {
       <div className="stay-text">
         <p>Visit Us at:</p>
         <h4>Dhabaleswar Temple</h4>
-        <h4>Gurujanga, Khurda, Odisha, India</h4>
+        <h4>Gurujanga, Khurda, Odisha, India, 752055</h4>
       </div>
     </div>
 

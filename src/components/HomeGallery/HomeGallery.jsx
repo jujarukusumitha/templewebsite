@@ -5,10 +5,10 @@ import { useNavigate } from "react-router-dom";
 import "./HomeGallery.css";
 
 // Import your images
-import image1 from "../assest/gallery/image1.png";
-import image2 from "../assest/gallery/image2.png";
-import image3 from "../assest/gallery/image3.png";
-import image4 from "../assest/gallery/image4.png";
+import image1 from '../../assest/gallery/image1.png';
+import image2 from '../../assest/gallery/image2.png';
+import image3 from '../../assest/gallery/image3.png';
+import image4 from '../../assest/gallery/image4.png';
 
 function HomeGallery() {
  /* const [showAll, setShowAll] = useState(false);*/

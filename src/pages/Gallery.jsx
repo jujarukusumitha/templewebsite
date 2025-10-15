@@ -24,28 +24,40 @@ import video1 from "../assest/gallery/video1.mp4";
 import video2 from "../assest/gallery/video2.mp4";
 
 function Gallery() {
-  // ✅ Image List
   const images = [
     image, image1, image2, image3, image4, image5, image6,
     image7, image8, image9, image10, image11, image12,
     image13, image14, image15
   ];
 
-  // ✅ Combined Video List (Local + YouTube)
   const videos = [
     { type: "youtube", src: "https://www.youtube.com/embed/khoM-9NTtUw" },
-    {type: "youtube", src: "https://www.youtube.com/embed/nYUThh8cugg" },
+    { type: "youtube", src: "https://www.youtube.com/embed/nYUThh8cugg" },
     { type: "local", src: video1 },
     { type: "local", src: video2 }
   ];
 
   const [showAllImages, setShowAllImages] = useState(false);
-  const [selectedMedia, setSelectedMedia] = useState(null);
+  const [selectedImageIndex, setSelectedImageIndex] = useState(null);
 
   const displayedImages = showAllImages ? images : images.slice(0, 8);
 
-  const openLightbox = (item) => setSelectedMedia(item);
-  const closeLightbox = () => setSelectedMedia(null);
+  const openLightbox = (index) => setSelectedImageIndex(index);
+  const closeLightbox = () => setSelectedImageIndex(null);
+
+  const showPrevImage = (e) => {
+    e.stopPropagation();
+    setSelectedImageIndex((prev) =>
+      prev === 0 ? images.length - 1 : prev - 1
+    );
+  };
+
+  const showNextImage = (e) => {
+    e.stopPropagation();
+    setSelectedImageIndex((prev) =>
+      prev === images.length - 1 ? 0 : prev + 1
+    );
+  };
 
   return (
     <div className="gallery-page">
@@ -54,7 +66,10 @@ function Gallery() {
         <div className="hero-overlay">
           <div className="hero-content">
             <h1>🔱 Dhabaleswar Temple Gallery 🔱</h1>
-            <p>Experience the sacred charm of Dhabaleswar Temple through our gallery of images and videos.</p>
+            <p>
+              Experience the sacred charm of Dhabaleswar Temple through our
+              gallery of images and videos.
+            </p>
           </div>
         </div>
       </section>
@@ -63,35 +78,37 @@ function Gallery() {
       <section className="gallery-section">
         <h2>ॐ Dhabaleswar Temple Images ॐ</h2>
         <p>🔱 Discover the divine beauty of Dhabaleswar Temple through our photos.🔱</p>
+
         <div className="gallery-grid">
           {displayedImages.map((src, index) => (
             <div
               key={index}
               className="gallery-item"
-              onClick={() => openLightbox({ type: "image", src })}
+              onClick={() => openLightbox(index)}
             >
               <img src={src} alt={`Gallery ${index + 1}`} />
             </div>
           ))}
         </div>
+
         {images.length > 3 && (
-          <button className="see-more-btn" onClick={() => setShowAllImages(!showAllImages)}>
+          <button
+            className="see-more-btn"
+            onClick={() => setShowAllImages(!showAllImages)}
+          >
             {showAllImages ? "Show Less" : "View More"}
           </button>
         )}
       </section>
 
-      {/* ✅ COMBINED VIDEO SECTION */}
+      {/* ✅ VIDEO SECTION */}
       <section className="gallery-section">
-        <h2> ॐ Dhabaleswar Temple Videos ॐ</h2>
+        <h2>ॐ Dhabaleswar Temple Videos ॐ</h2>
         <p>🔱 Experience the divine moments through our video collection. 🔱</p>
+
         <div className="gallery-grid">
           {videos.map((item, index) => (
-            <div
-              key={index}
-              className="gallery-item"
-              onClick={() => openLightbox(item)}
-            >
+            <div key={index} className="gallery-item">
               {item.type === "local" ? (
                 <video src={item.src} muted />
               ) : (
@@ -105,53 +122,31 @@ function Gallery() {
           ))}
         </div>
       </section>
-{/* ✅ LIGHTBOX (Images + Local Videos + YouTube) */}
-{selectedMedia && (
-  <div className="lightbox" onClick={closeLightbox}>
-    <span className="close" onClick={closeLightbox}>&times;</span>
 
-    {selectedMedia.type === "image" && (
-      <img className="lightbox-img" src={selectedMedia.src} alt="View" />
-    )}
+      {/* ✅ IMAGE LIGHTBOX WITH PREV/NEXT */}
+      {selectedImageIndex !== null && (
+        <div className="lightbox" onClick={closeLightbox}>
+          <span className="close" onClick={closeLightbox}>
+            &times;
+          </span>
 
-    {selectedMedia.type === "local" && (
-      <video
-        className="lightbox-img"
-        src={selectedMedia.src}
-        controls
-        autoPlay
-        allowFullScreen
-        webkitAllowFullScreen
-        mozAllowFullScreen
-        onLoadedMetadata={(e) => {
-          const el = e.target;
-          if (el.requestFullscreen) el.requestFullscreen();
-          else if (el.webkitEnterFullscreen) el.webkitEnterFullscreen();
-        }}
-      />
-    )}
+          {/* Navigation Buttons */}
+          <button className="nav-btn prev-btn" onClick={showPrevImage}>
+            ❮ 
+          </button>
+          <button className="nav-btn next-btn" onClick={showNextImage}>
+             ❯
+          </button>
 
-    {selectedMedia.type === "youtube" && (
-      <iframe
-        className="lightbox-img"
-        src={selectedMedia.src}
-        title="YouTube Video"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowFullScreen
-        webkitAllowFullScreen
-        mozAllowFullScreen
-        onLoad={(e) => {
-          const el = e.target;
-          if (el.requestFullscreen) el.requestFullscreen();
-        }}
-      ></iframe>
-    )}
-  </div>
-)}
-
+          <img
+            className="lightbox-img"
+            src={images[selectedImageIndex]}
+            alt="Gallery View"
+          />
+        </div>
+      )}
     </div>
   );
 }
 
 export default Gallery;
-

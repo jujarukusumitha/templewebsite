@@ -6,6 +6,14 @@
   background-color: white;
 }
 
+/* HomeGallery.css or main CSS file */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+.home-gallery {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: white;
+}
+
 .gallery-title {
   font-family: 'Crimsom Text', serif;
   font-size: 2rem;
@@ -84,4 +92,3 @@
     font-size: 0.9rem;
   }
 }
-
