@@ -184,10 +184,10 @@
 .specialty-tab {
   padding: 10px 20px;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 800;
   border-radius: 10px;
   cursor: pointer;
-  background: linear-gradient(135deg,  #F05522); /* Gradient orange-gold */
+  background: linear-gradient(135deg,#FFD700 , #F05522); /* Gradient orange-gold */
   color: #fff;
   border: none; /* Remove any default borders */
   transition: all 0.3s ease;
@@ -195,13 +195,13 @@
 
 /* Hover effect */
 .specialty-tab:hover {
-  background: linear-gradient(135deg, #F05522); /* Reverse gradient on hover */
+  background: linear-gradient(135deg, #F05522,#FFD700); /* Reverse gradient on hover */
   color: #fff; /* Keep text white */
 }
 
 /* Active tab */
 .specialty-tab.active {
-  background: #F05522; /* Solid orange for active tab */
+  background: #FFD700 ,#F05522; /* Solid orange for active tab */
   color: #fff;
 }
 

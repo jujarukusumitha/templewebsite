@@ -37,8 +37,8 @@ function Events() {
       {/* Hero section remains unchanged */}
       <section className="hero about-hero">
         <div className="hero-content">
-          <h1>About Dhabaleswar Temple</h1>
-          <p>Where tradition meets devotion, offering peace and blessings to all.</p>
+          <h1>Temple Events & Festivals</h1>
+          <p>A journey of faith, culture and celebration at Dhabaleshwar Temple. </p>
         </div>
       </section>
 
