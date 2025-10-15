@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import "./Navbar.css";
+import logo from "../assest/temple_logo.png"; // ✅ import your logo
 
 function Navbar() {
   const [isHeroInView, setIsHeroInView] = useState(true);
@@ -31,21 +32,55 @@ function Navbar() {
     };
   }, [location.pathname]);
 
-  const getLinkClass = (path) => (
-    location.pathname === path ? "active" : ""
-  );
+  const getLinkClass = (path) => (location.pathname === path ? "active" : "");
 
   return (
     <nav className={`navbar ${isHeroInView ? "transparent" : "colored"}`}>
-      <h2 className="logo"> 🛕Dhabaleswar Temple</h2>
-      <ul>
-        <li><Link to="/" className={getLinkClass("/")}>Home</Link></li>
-        <li><Link to="/about" className={getLinkClass("/about")}>About</Link></li>
-        <li><Link to="/events" className={getLinkClass("/events")}>Events</Link></li>
-        <li><Link to="/gallery" className={getLinkClass("/gallery")}>Gallery</Link></li>
-        <li><Link to="/contact" className={getLinkClass("/contact")}>Contact</Link></li>
-        <li><Link to="/donation" className={getLinkClass("/donation")}>Donation</Link></li>
+      {/* ✅ Logo */}
+      <div className="logo-container">
+        <img src={logo} alt="Dhabaleswar Temple Logo" className="logo-image" />
+      </div>
+
+      {/* ✅ Navbar Menu */}
+      <ul className={`navbar-menu ${isOpen ? "show" : ""}`}>
+        <li>
+          <Link to="/" className={getLinkClass("/")} onClick={() => setIsOpen(false)}>
+            Home
+          </Link>
+        </li>
+        <li>
+          <Link to="/about" className={getLinkClass("/about")} onClick={() => setIsOpen(false)}>
+            About
+          </Link>
+        </li>
+        <li>
+          <Link to="/events" className={getLinkClass("/events")} onClick={() => setIsOpen(false)}>
+            Events
+          </Link>
+        </li>
+        <li>
+          <Link to="/gallery" className={getLinkClass("/gallery")} onClick={() => setIsOpen(false)}>
+            Gallery
+          </Link>
+        </li>
+        <li>
+          <Link to="/contact" className={getLinkClass("/contact")} onClick={() => setIsOpen(false)}>
+            Contact
+          </Link>
+        </li>
+        <li>
+          <Link to="/donation" className={getLinkClass("/donation")} onClick={() => setIsOpen(false)}>
+            Donation
+          </Link>
+        </li>
       </ul>
+
+      {/* ✅ Hamburger Icon */}
+      <div className={`hamburger ${isOpen ? "active" : ""}`} onClick={toggleMenu}>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
     </nav>
   );
 }
