@@ -40,6 +40,12 @@
   gap: 15px;
    margin-bottom: 1rem;
 }
+.gallery-gridd{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+   margin-bottom: 1rem;
+}
 .gallery-item img {
    height:200px;
    width: 100%;
@@ -179,6 +185,7 @@
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     gap: 8px;
   }
+  
   .gallery-item img {
     height: 100px;
   }
@@ -193,4 +200,8 @@
     font-size: 0.8rem;
   }
 }
-
+@media (max-width: 320px) {
+  .gallery-gridd {
+ margin-left: -7px;
+  }
+}

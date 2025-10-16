@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import "./Navbar.css";
-import logo from "../assest/temple_logo.png"; // ✅ import your logo
+import logo from "../assest/Trishullogo.png"; // ✅ import your logo
 
 function Navbar() {
   const [isHeroInView, setIsHeroInView] = useState(true);
@@ -36,12 +36,11 @@ function Navbar() {
 
   return (
     <nav className={`navbar ${isHeroInView ? "transparent" : "colored"}`}>
-      {/* ✅ Logo */}
-      <div className="logo-container">
-        <img src={logo} alt="Dhabaleswar Temple Logo" className="logo-image" />
-      </div>
+  
+      
+       <div className="logo"><div className={isHeroInView ? "logoImg": "logoImg2"}></div><div className="logoText"> <span className="fancy-letter">D</span>habaleswar Temple</div></div>
 
-      {/* ✅ Navbar Menu */}
+   
       <ul className={`navbar-menu ${isOpen ? "show" : ""}`}>
         <li>
           <Link to="/" className={getLinkClass("/")} onClick={() => setIsOpen(false)}>
@@ -69,13 +68,18 @@ function Navbar() {
           </Link>
         </li>
         <li>
-          <Link to="/donation" className={getLinkClass("/donation")} onClick={() => setIsOpen(false)}>
+          <Link
+          to="/donation"
+          className={`navbar-item ${
+            ["/donation", "/donationform"].includes(location.pathname) ? "active" : ""
+          }`}onClick={() => setIsOpen(false)}
+        >
             Donation
           </Link>
         </li>
       </ul>
 
-      {/* ✅ Hamburger Icon */}
+
       <div className={`hamburger ${isOpen ? "active" : ""}`} onClick={toggleMenu}>
         <span></span>
         <span></span>

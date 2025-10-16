@@ -18,6 +18,10 @@
   flex: 1;
   min-width: 260px;
 }
+input,
+textarea {
+  border-radius: 10px;
+}
 .info-icon {
   display: flex;
   justify-content: center;
@@ -41,19 +45,60 @@
   line-height: 1.4;
 }
 .info-text a:hover {
-  color: #000;
+  color: #dc4504;
   text-decoration: underline;
+}
+
+.error-text {
+  color: #ff4d4d;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.status-message.success {
+  color: green;
+  margin-top: 10px;
+}
+
+.status-message.error {
+  color: red;
+  margin-top: 10px;
+}
+
+@media (min-width: 1024px) and (max-width: 1279px){
+  .contact-info-bar {
+    display: flex
+;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 10px;
+    background: linear-gradient(90deg, #fdbb2d 0%, #f88e2c 100%);
+    color: #fff;
+    padding: 50px 80px;
+    flex-wrap: wrap;
+    margin: 50px 20px;
+}
 }
 /* 📱 Responsive Info Bar */
 @media (max-width: 992px) {
-  .contact-info-bar {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 40px 30px;
-  }
+.contact-info-bar {
+  display: flex;               /* Arrange items in a row */
+  justify-content: flex-start; /* Align items from the left (start) */
+  align-items: flex-start;     /* Align items from the top */
+  text-align: left;            /* Align text to the left */
+  padding: 40px 30px;
+  gap: 30px;                   /* Add spacing between boxes */
+  flex-wrap: wrap;             /* Make it responsive on small screens */
+}
+
   .info-box {
-    justify-content: center;
+    
   }
   .info-text {
     text-align: center;
@@ -85,8 +130,7 @@
 .form-row input {
   flex: 1;
 }
-input,
-textarea {
+.contact-input ,.contact-textarea{
   width: 100%;
   padding: 12px;
   border: 1px solid #ffd700;
@@ -101,7 +145,7 @@ textarea:focus {
   border-color: #f88e2c;
   box-shadow: 0 0 8px rgba(248, 142, 44, 0.4);
 }
-textarea {
+.contact-textarea{
   height: 150px;
   resize: none;
 }
@@ -174,7 +218,7 @@ textarea {
     flex-direction: column;
   }
   .contact-section {
-    flex-direction: column;
+  
     align-items: center;
     gap: 30px;
   }

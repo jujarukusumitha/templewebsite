@@ -39,18 +39,21 @@
 }
 
 .event-card {
-  position: relative;
-  border-radius: 12px;
-  overflow: hidden;
-  z-index: 0; /* ensures content stays above the glow */
-  background: white;
-  padding: 10px;
-  width: 300px; /* fixed width */
-  max-width: 300px;
-  text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 0;
+    background: white;
+    padding: 15px;
+    width: 340px;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s 
+ease, box-shadow 0.3s 
+ease;
+  box-shadow: 0 4px 15px rgb(204, 201, 201);
+  
 }
-
 /* ✨ Glowing border effect */
 .event-card::before {
   content: "";
@@ -58,7 +61,7 @@
   inset: 0; /* cover entire card */
   padding: 2px; /* thickness of border */
   border-radius: 12px;
-  background: linear-gradient(45deg, #ffdd00);
+  background: linear-gradient(45deg, rgb(234, 231, 231));
   background-size: 300% 300%;
   animation: shine 5s linear infinite;
   -webkit-mask:
@@ -125,7 +128,7 @@
 /* ============================= */
 /* Page Heading & Intro */
 /* ============================= */
-.page h1 {
+.headerevent  {
   font-family: 'Cinzel', serif;
   font-size: 2.2rem;
   margin: 30px 0 15px;
@@ -150,9 +153,10 @@
 /* Responsive heading part*/
 /* ============================= */
 @media (max-width: 768px) {
-  .page h1 {
-    font-size: 1.5rem; /* smaller heading for phones */
+  .headerevent {
+    font-size: 1.9rem; /* smaller heading for phones */
     margin: 20px 0 10px;
+    margin-top: 50px;
   }
   .page p {
     font-size: 0.95rem; /* smaller paragraph text */

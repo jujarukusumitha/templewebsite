@@ -121,6 +121,8 @@ body {
 
 }
 
+
+
 /* Responsive design */
 @media (max-width: 900px) {
   .hours-container {
@@ -153,8 +155,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.6rem;
-  width: 99vw; /* ensure full width */
+
+
   top: 0;      /* stick to top */
   left: 0;
   z-index: 1000; /* stay above content */
@@ -171,6 +173,7 @@ body {
   gap: 1.7rem;
    list-style: none;
    padding: 10px;
+   margin-right: 20px;
    
  }
 .navbar a {
@@ -243,6 +246,15 @@ body {
   justify-content: center;
   z-index: 1000;
 }
+.textemail{
+  text-decoration: none;
+  color: #000;
+  cursor: pointer;
+}
+.textemail:hover {
+  color: #dc4504;
+  text-decoration: underline;
+}
 
 /* Modal box */
 .modal-content {
@@ -312,6 +324,7 @@ body {
     align-items: flex-start;
     gap: -0px;
 }
+
 .hours-cards {
     display: flex
 ;
@@ -701,6 +714,7 @@ font-size: 2.8rem;
   max-width: 900px;
   margin: 0 auto;
   padding: 2rem;
+  
 }
 .stay-center {
   background-color: #FFFFFF;
@@ -720,10 +734,11 @@ font-size: 2.8rem;
   max-width: 900px;
   margin: 0 auto;
   padding: 2rem;
+  margin-top: -25px;
 }
 .stay-center {
   background: #fff;
-    padding: 20px;
+  
     margin: 20px;
     border: 0;
     color: #000;
@@ -745,7 +760,10 @@ font-size: 2.8rem;
     overflow-x: hidden;
     width: 100%;
   }
-
+.stay-center{
+  width: 100%;
+  margin-left: -5px;
+}
   .hours-section {
     padding: 20px 10px;
     text-align: center;
@@ -794,6 +812,34 @@ font-size: 2.8rem;
     width: 100%;
     padding: 15px;
   }
+  .navbar ul { 
+  display: flex; 
+  gap: 10px;
+   list-style: none;
+   padding: 0px;
+   
+ }
+ .navbar .logo {
+    font-family: "Crimson Text", serif;
+    color: #FFF5E1;
+    font-weight: 800;
+    font-size: 1.0rem;
+    letter-spacing: 1px;
+    margin-left: -30px;
+}
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    .stay-informed-section h2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #F05522;
+    margin-bottom: 50px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    font-family: 'Georgia', serif;
+    text-transform: capitalize;
+    margin-bottom: -3px;
+}
 }
 
 /* For screens 375px and smaller (iPhone size) */
@@ -826,7 +872,10 @@ font-size: 2.8rem;
   .hours-right h2 {
     font-size: 1.4rem;
   }
-
+.stay-center{
+  width: 100%;
+  margin-left: -28px;
+}
   .hours-right p {
     width: 95%;
     font-size: 0.8rem;

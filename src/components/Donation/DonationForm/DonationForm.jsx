@@ -83,8 +83,8 @@ export default function DonationForm() {
       <div className="donation-container">
          <section className="hero about-hero">
         <div className="hero-content">
-          <h1>Donation </h1>
-          <p>Home ॐ Donation </p>
+          <h1>ॐ Donation ॐ</h1>
+          <p>Each donation reflects faith, devotion, and support towards temple activities and spiritual growth.</p>
         </div>
       </section>
         <header className="donation-header">

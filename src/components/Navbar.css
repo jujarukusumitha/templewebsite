@@ -13,6 +13,13 @@
   color: yellow;
   font-weight: bold;
 }
+.fancy-letter {
+  background: linear-gradient(45deg, #aa0303, #f47728);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 38px;
+  font-weight: 900;
+}
 
 .colored {
   background: linear-gradient(
@@ -29,13 +36,36 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.6rem 1rem;
+  
   width: 100%;
   top: 0;
   left: 0;
   z-index: 1000;
 }
+.logo{
+    display: flex;
+    align-items: center;
+  gap: 0;  
+}
 
+.logoImg {
+  width: 80px;   /* set your size */
+  height: 80px;
+  background-color: #FFD700;  
+  -webkit-mask: url("../assest/Trishullogo.png") no-repeat center;
+  -webkit-mask-size: contain;
+  mask: url("../assest/Trishullogo.png") no-repeat center;
+  mask-size: contain;
+}
+.logoImg2 {
+  width: 80px; 
+  height: 80px;
+  background-color: #aa4303;  
+  -webkit-mask: url("../assest/Trishullogo.png") no-repeat center;
+  -webkit-mask-size: contain;
+  mask: url("../assest/Trishullogo.png") no-repeat center;
+  mask-size: contain;
+}
 /* ============================= */
 /* Logo Styling */
 /* ============================= */
@@ -44,10 +74,17 @@
   align-items: center;
 }
 
-.logo-image {
-  height: 60px;
-  width: auto;
-  object-fit: contain;
+.logoimage {
+  height: 80px;
+  width: 150px;
+  
+}
+.logoText {
+  margin-left: -20px;            /* remove any extra margin */
+  padding-left: 0;
+ background: linear-gradient(to right, #e85555, rgb(251, 92, 6));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* ============================= */
@@ -63,10 +100,13 @@
 .navbar-menu li a {
   font-family: "Crimson Text", serif;
   color: #FFF5E1;
-  font-size: 17px;
+  font-size: 20px;
   text-decoration: none;
   font-weight: 800;
   transition: color 0.3s;
+}
+.navbar-menu li a:hover{
+  color: yellow;
 }
 
 .navbar a:hover {
@@ -102,7 +142,13 @@
 .hamburger.active span:nth-child(3) {
   transform: rotate(-45deg) translate(5px, -5px);
 }
-
+@media screen and (max-width: 768px) {
+.logoText {
+    margin-left: -20px;
+    padding-left: 0;
+    font-size: 18px;
+}
+}
 /* ============================= */
 /* Mobile Styles */
 /* ============================= */
@@ -140,6 +186,7 @@
 
   .navbar-menu.show {
     transform: translateY(0);
+    background-color: #FFF5E1;
   }
 
   .navbar-menu li {
@@ -181,9 +228,15 @@
   .hamburger.active span:nth-child(3) {
     transform: rotate(-45deg) translate(5px, -5px);
   }
+  .navbar ul li .active {
+    color: #e8c403;
+    font-weight: bold;
+}
 }
 
-
+.transparent > ul > li > a:hover{
+  color: #e8c403;
+}
 /* ============================= */
 /* Tablet/Desktop */
 /* ============================= */
@@ -193,7 +246,7 @@
     position: static;
     flex-direction: row;
     max-height: none;
-    background: transparent;
+    
   }
 
   .hamburger {

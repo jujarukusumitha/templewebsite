@@ -106,7 +106,7 @@ function Gallery() {
         <h2>ॐ Dhabaleswar Temple Videos ॐ</h2>
         <p>🔱 Experience the divine moments through our video collection. 🔱</p>
 
-        <div className="gallery-grid">
+        <div className="gallery-gridd">
           {videos.map((item, index) => (
             <div key={index} className="gallery-item">
               {item.type === "local" ? (

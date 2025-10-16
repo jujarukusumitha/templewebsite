@@ -47,8 +47,9 @@ export default function DonationArchive() {
    
  <section className="hero about-hero">
         <div className="hero-content">
-          <h1>Donation Archive</h1>
-          <p>Home ॐ Donation Archive</p>
+          <h1>ॐ Donation Archive ॐ</h1>
+          <p> Our Donation Archive honors the heartfelt contributions of devotees who support the temple’s
+             spiritual and community activities.</p>
         </div>
       </section>
         

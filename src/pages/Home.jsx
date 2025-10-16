@@ -147,7 +147,7 @@ function Home() {
       <div className="stay-text">
         <p>For Assistance, Reach Out to Our HELPLINE!</p>
         <h4>Phone: +91 9337287145</h4>
-        <h4>Email: chaitanyarana4@gmail.com</h4>
+        <h4 className="infoemail">Email: <a href="mailto:chaitanyarana4@gmail.com" className="textemail">chaitanyarana4@gmail.com</a></h4>
       </div>
     </div>
 

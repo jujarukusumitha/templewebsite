@@ -44,7 +44,7 @@ function Events() {
 
       {/* Events section with background image */}
       <div className="events-section">
-        <h1>Events</h1>
+        <h1 className="headerevent">Events</h1>
         <p>
           At Dhabaleswar Temple, we celebrate traditions with devotion and joy. 
           Every festival and procession is an opportunity to connect with the divine, 
