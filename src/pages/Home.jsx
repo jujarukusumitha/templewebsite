@@ -105,9 +105,9 @@ function Home() {
         <div className="hours-subcard">
           <h3>Temple Timings</h3>
           <ul>
-            <li>Morning Opening: 5:00 am</li>
-            <li>Afternoon Closing: 2:00 pm</li>
-            <li>Evening Opening: 5:00 pm</li>
+            <li>Morning Opening: 3:00 am</li>
+            <li>Afternoon Closing: 1:00 pm</li>
+            <li>Evening Opening: 3:00 pm</li>
             <li>Evening Closing: 9:00 pm</li>
           </ul>
         </div>

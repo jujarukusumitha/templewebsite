@@ -84,7 +84,7 @@
   padding-left: 0;
  background: linear-gradient(to right, #e85555, rgb(251, 92, 6));
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: #cd1805;
 }
 
 /* ============================= */
