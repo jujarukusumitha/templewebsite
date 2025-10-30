@@ -42,7 +42,7 @@ function Events() {
         </div>
       </section>
 
-      {/* Events section with background image */}
+
       <div className="events-section">
         <h1 className="headerevent">Events</h1>
         <p>
