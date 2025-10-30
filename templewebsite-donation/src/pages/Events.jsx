@@ -52,7 +52,6 @@ function Events() {
           Join us in our sacred celebrations filled with rituals, music, and cultural performances.
         </p>
 
-        {/* Events List */}
         <div className="events-list">
           {events.map((event, index) => (
             <div key={index} className="event-card">
