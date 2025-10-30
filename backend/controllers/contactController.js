@@ -1,8 +1,6 @@
 import Contact from "../models/Contact.js";
 
-// @desc    Create new contact message
-// @route   POST /api/contact
-// @access  Public
+
 export const createContact = async (req, res) => {
   try {
     const { firstName, lastName, email, number, message } = req.body;
@@ -28,9 +26,7 @@ export const createContact = async (req, res) => {
   }
 };
 
-// @desc    Get all contact messages (optional, for admin panel)
-// @route   GET /api/contact
-// @access  Private/Admin
+
 export const getContacts = async (req, res) => {
   try {
     const contacts = await Contact.find().sort({ createdAt: -1 });

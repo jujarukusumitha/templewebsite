@@ -1,8 +1,6 @@
 import Donation from "../models/Donation.js";
 
-// @desc    Create new donation
-// @route   POST /api/donation
-// @access  Public
+
 export const createDonation = async (req, res) => {
   try {
     const { name, email, amount, paymentMethod, campaignId, message } = req.body;
