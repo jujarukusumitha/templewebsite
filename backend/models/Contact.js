@@ -11,7 +11,6 @@ const contactSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-// Explicitly name collection "contact"
 const Contact = mongoose.model("Contact", contactSchema, "contact");
 
 export default Contact;

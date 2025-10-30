@@ -3,7 +3,7 @@ import Contact from "../models/Contact.js";
 
 const router = express.Router();
 
-// POST route to store form data
+
 router.post("/", async (req, res) => {
   try {
     const { firstName, lastName, email, number, message } = req.body;
