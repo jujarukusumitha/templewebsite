@@ -1,45 +1,9 @@
 import express from "express";
-import Donation from "../models/Donation.js";
+import { createDonation, getDonations } from "../controllers/donationController.js";
 
 const router = express.Router();
 
-
-router.post("/", async (req, res) => {
-  try {
-    const { name, email, amount, paymentMethod, campaignId, message } = req.body;
-
-    if (!name || !email || !amount || !paymentMethod || !campaignId) {
-      return res.status(400).json({ error: "Please fill all required fields." });
-    }
-
-    const newDonation = new Donation({
-      name,
-      email,
-      amount,
-      paymentMethod,
-      campaignId,
-      message,
-    });
-
-    await newDonation.save();
-
-    res
-      .status(201)
-      .json({ success: true, message: "Donation submitted successfully!" });
-  } catch (error) {
-    console.error("Error saving donation:", error);
-    res.status(500).json({ error: "Server error. Please try again later." });
-  }
-});
-
-
-router.get("/", async (req, res) => {
-  try {
-    const donations = await Donation.find().sort({ createdAt: -1 });
-    res.status(200).json(donations);
-  } catch (error) {
-    res.status(500).json({ error: error.message });
-  }
-});
+router.post("/", createDonation);
+router.get("/", getDonations);
 
 export default router;
